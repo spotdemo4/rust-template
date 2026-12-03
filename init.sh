@@ -484,7 +484,7 @@ configure_renovate() {
     return
   fi
   if [[ $forge == github ]]; then
-    replace_literal "spotdemo4/$old_slug" "$repo_path" "$file"
+    replace_literal "trev-zip/$old_slug" "$repo_path" "$file"
   else
     replace_literal 'template/rust' "$repo_path" "$file"
     replace_literal 'https://trev.zip/api/v1' "${web_url%/"$repo_path"}/api/v1" "$file"
